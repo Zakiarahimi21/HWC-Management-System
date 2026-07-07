@@ -1,0 +1,63 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run PHP Script",
+			"type": "shell",
+			"command": "c:\\xampp\\php\\php.exe"
+		},
+		{
+			"label": "Run Campus Migration",
+			"type": "shell",
+			"command": "c:\\xampp\\php\\php.exe",
+			"args": [
+				"add_campus_field.php"
+			]
+		},
+		{
+			"label": "PHP Syntax Check",
+			"type": "shell",
+			"command": "c:\\xampp\\php\\php.exe",
+			"args": [
+				"-l",
+				"medicine_requests.php"
+			]
+		},
+		{
+			"label": "PHP Syntax Check Admin",
+			"type": "shell",
+			"command": "c:\\xampp\\php\\php.exe",
+			"args": [
+				"-l",
+				"admin_dashboard.php"
+			]
+		},
+		{
+			"label": "PHP Syntax Check Register",
+			"type": "shell",
+			"command": "c:\\xampp\\php\\php.exe",
+			"args": [
+				"-l",
+				"register.php"
+			]
+		},
+		{
+			"label": "PHP Syntax Check Profile",
+			"type": "shell",
+			"command": "c:\\xampp\\php\\php.exe",
+			"args": [
+				"-l",
+				"profile.php"
+			]
+		},
+		{
+			"label": "PHP Syntax Check Register",
+			"type": "shell",
+			"command": "c:\\xampp\\php\\php.exe",
+			"args": [
+				"-l",
+				"register.php"
+			]
+		}
+	]
+}
